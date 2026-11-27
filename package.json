@@ -2,7 +2,7 @@
   "name": "asna-joyeria-storefront",
   "version": "1.0.0",
   "private": true,
-  "scripts": { "dev": "next dev --webpack", "build": "next build --webpack", "start": "next start" },
+  "scripts": { "dev": "next dev --webpack", "build": "next build --webpack", "start": "next start", "cf:build": "opennextjs-cloudflare build", "cf:preview": "opennextjs-cloudflare preview", "cf:deploy": "opennextjs-cloudflare deploy", "cf:typegen": "wrangler types --env-interface CloudflareEnv cloudflare-env.d.ts" },
   "dependencies": { "lenis": "^1.3.27", "next": "16.3.1", "react": "19.2.8", "react-dom": "19.2.8" },
-  "devDependencies": { "@types/node": "24.0.0", "@types/react": "19.2.7", "@types/react-dom": "19.2.3", "typescript": "5.9.3" }
+  "devDependencies": { "@opennextjs/cloudflare": "1.19.10", "@types/node": "24.0.0", "@types/react": "19.2.7", "@types/react-dom": "19.2.3", "typescript": "5.9.3", "wrangler": "4.156.2" }
 }

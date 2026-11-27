@@ -1,0 +1,9 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "asna-joyeria-storefront",
+  "main": ".open-next/worker.js",
+  "account_id": "8e35ab4dd89d479904cba578ae07a216",
+  "compatibility_date": "2026-11-27",
+  "compatibility_flags": ["nodejs_compat"],
+  "assets": { "directory": ".open-next/assets", "binding": "ASSETS" }
+}

@@ -1,4 +1,6 @@
-const STORE_API = (process.env.NEXT_PUBLIC_WC_STORE_API_URL || "https://asnajoyeria.com/wp-json/wc/store/v1").replace(/\/$/, "");
+// The browser talks to our same-origin Next.js route handler. That handler
+// forwards requests to WooCommerce and avoids requiring cross-origin cart CORS.
+const STORE_API = "/api/wc";
 const CART_TOKEN_KEY = "asna_wc_cart_token";
 
 function readCartToken() {
