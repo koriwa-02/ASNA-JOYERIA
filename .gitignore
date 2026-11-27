@@ -1,0 +1,12 @@
+node_modules
+.next
+.open-next
+.sites-runtime
+dist
+out
+.wrangler
+.env*
+!.env.example
+cloudflare-env.d.ts
+.DS_Store
+*.tsbuildinfo
